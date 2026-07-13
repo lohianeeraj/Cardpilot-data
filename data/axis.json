@@ -2,6 +2,49 @@
   "$schema": "../schema/reward-schema.json",
   "schemaVersion": "1.0.0",
   "issuer": { "id": "axis", "name": "Axis Bank", "country": "IN" },
-  "cards": [],
-  "notes": "Placeholder: add official, date-verified Axis Bank card reward rules."
+  "lastVerified": "2026-07-13",
+  "cards": [
+    {
+      "id": "axis-bank-ace-credit-card",
+      "name": "Axis Bank ACE Credit Card",
+      "rewardCurrency": "cashback",
+      "annualFeeInr": 499,
+      "sourceUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card?cta=cc-",
+      "lastVerified": "2026-07-13",
+      "rewardRules": [
+        {
+          "id": "google-pay-utilities-and-recharges",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 5, "perSpendInr": 100, "cashValueInr": 5 },
+          "conditions": {
+            "description": "Utility bill payments and recharges completed through Google Pay; combined cap with the 4% category.",
+            "merchantCategories": ["utilities", "recharge"],
+            "monthlyRewardCap": { "value": 500, "currency": "INR", "cycle": "billing-cycle" }
+          },
+          "sourceUrl": "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/ace-cashback-capping.pdf",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "food-delivery-and-cabs",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 4, "perSpendInr": 100, "cashValueInr": 4 },
+          "conditions": {
+            "description": "Eligible Swiggy, Zomato and Ola transactions; combined cap with the 5% category.",
+            "merchantCategories": ["swiggy", "zomato", "ola"],
+            "monthlyRewardCap": { "value": 500, "currency": "INR", "cycle": "billing-cycle" }
+          },
+          "sourceUrl": "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/ace-cashback-capping.pdf",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "general-spends",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 1.5, "perSpendInr": 100, "cashValueInr": 1.5 },
+          "conditions": { "description": "Other eligible spends; excludes EMI, wallet loads, cash withdrawals and rent payments.", "exclusions": ["emi", "wallet", "cash-withdrawal", "rent"] },
+          "sourceUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card?cta=cc-",
+          "lastVerified": "2026-07-13"
+        }
+      ]
+    }
+  ]
 }

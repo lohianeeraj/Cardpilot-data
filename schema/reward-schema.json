@@ -64,6 +64,16 @@
             "description": { "type": "string", "minLength": 1 },
             "merchantCategories": { "type": "array", "items": { "type": "string" } },
             "monthlyCap": { "type": "number", "minimum": 0 },
+            "monthlyRewardCap": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["value", "currency"],
+              "properties": {
+                "value": { "type": "number", "minimum": 0 },
+                "currency": { "type": "string", "minLength": 1 },
+                "cycle": { "type": "string", "enum": ["calendar-month", "billing-cycle"] }
+              }
+            },
             "minimumSpendInr": { "type": "number", "minimum": 0 },
             "exclusions": { "type": "array", "items": { "type": "string" } },
             "effectiveFrom": { "type": "string", "format": "date" },

@@ -2,6 +2,45 @@
   "$schema": "../schema/reward-schema.json",
   "schemaVersion": "1.0.0",
   "issuer": { "id": "sbi", "name": "SBI Card", "country": "IN" },
-  "cards": [],
-  "notes": "Placeholder: add official, date-verified SBI Card reward rules."
+  "lastVerified": "2026-07-13",
+  "cards": [
+    {
+      "id": "cashback-sbi-card",
+      "name": "CASHBACK SBI Card",
+      "rewardCurrency": "cashback",
+      "annualFeeInr": 999,
+      "sourceUrl": "https://www.sbicard.com/en/faq/cashback-sbi-card-faq.page",
+      "lastVerified": "2026-07-13",
+      "rewardRules": [
+        {
+          "id": "online-spends",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 5, "perSpendInr": 100, "cashValueInr": 5 },
+          "conditions": {
+            "description": "Eligible online transactions. Exclusions include utilities, insurance, fuel, rent, wallets, education, jewellery, railways, digital gaming, tolls, government transactions and EMI.",
+            "merchantCategories": ["online"],
+            "exclusions": ["utilities", "insurance", "fuel", "rent", "wallet", "education", "jewellery", "railways", "digital-gaming", "tolls", "government", "emi"],
+            "monthlyRewardCap": { "value": 2000, "currency": "INR", "cycle": "billing-cycle" },
+            "effectiveFrom": "2026-04-01"
+          },
+          "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "offline-spends",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 1, "perSpendInr": 100, "cashValueInr": 1 },
+          "conditions": {
+            "description": "Eligible offline point-of-sale transactions, subject to the same exclusions as the card terms.",
+            "merchantCategories": ["offline"],
+            "exclusions": ["utilities", "insurance", "fuel", "rent", "wallet", "education", "jewellery", "railways", "digital-gaming", "tolls", "government", "emi"],
+            "monthlyRewardCap": { "value": 2000, "currency": "INR", "cycle": "billing-cycle" },
+            "effectiveFrom": "2026-04-01"
+          },
+          "sourceUrl": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+          "lastVerified": "2026-07-13"
+        }
+      ]
+    }
+  ]
 }

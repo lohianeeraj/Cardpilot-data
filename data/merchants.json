@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema/merchant-schema.json",
+  "schemaVersion": "1.0.0",
+  "merchants": [
+    { "id": "amazon-india", "name": "Amazon India", "aliases": ["Amazon", "Amazon.in"], "domains": ["amazon.in"], "categories": ["amazon", "online"] },
+    { "id": "swiggy", "name": "Swiggy", "domains": ["swiggy.com"], "categories": ["food-delivery", "grocery", "local-delivery", "dining"] },
+    { "id": "zomato", "name": "Zomato", "domains": ["zomato.com"], "categories": ["food-delivery", "dining"] },
+    { "id": "uber", "name": "Uber", "domains": ["uber.com"], "categories": ["local-cabs"], "mccs": ["4121"] },
+    { "id": "ola", "name": "Ola", "domains": ["olacabs.com"], "categories": ["local-cabs"], "mccs": ["4121"] }
+  ]
+}

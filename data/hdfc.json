@@ -2,6 +2,52 @@
   "$schema": "../schema/reward-schema.json",
   "schemaVersion": "1.0.0",
   "issuer": { "id": "hdfc", "name": "HDFC Bank", "country": "IN" },
-  "cards": [],
-  "notes": "Placeholder: add official, date-verified HDFC Bank card reward rules."
+  "lastVerified": "2026-07-13",
+  "cards": [
+    {
+      "id": "swiggy-hdfc-bank-credit-card",
+      "name": "Swiggy HDFC Bank Credit Card",
+      "rewardCurrency": "cashback",
+      "sourceUrl": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FPersonal%2FPay%2FCards%2FCredit+Card%2FCredit+Card+Landing+Page%2FCredit+Cards%2FSwiggy+HDFC+Bank+Credit+Card%2FT-and-C-Swiggy-HDFC-Bank-Credit-Card.pdf",
+      "lastVerified": "2026-07-13",
+      "rewardRules": [
+        {
+          "id": "swiggy-platform",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 10, "perSpendInr": 100, "cashValueInr": 10 },
+          "conditions": {
+            "description": "Eligible Swiggy Food, Instamart, Genie and Dineout transactions; excludes Swiggy Money Wallet, Liquor, Minis and later-designated exclusions.",
+            "merchantCategories": ["food-delivery", "grocery", "local-delivery", "dining"],
+            "monthlyRewardCap": { "value": 1500, "currency": "INR", "cycle": "billing-cycle" }
+          },
+          "sourceUrl": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FPersonal%2FPay%2FCards%2FCredit+Card%2FCredit+Card+Landing+Page%2FCredit+Cards%2FSwiggy+HDFC+Bank+Credit+Card%2FT-and-C-Swiggy-HDFC-Bank-Credit-Card.pdf",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "eligible-online-shopping",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 5, "perSpendInr": 100, "cashValueInr": 5 },
+          "conditions": {
+            "description": "Eligible online spends in the issuer's listed MCC/merchant categories, including apparel, electronics, department stores, online pet supplies, home decor, personal care, local cabs, entertainment, pharmacies and discount stores.",
+            "merchantCategories": ["apparel", "electronics", "department-store", "home-decor", "personal-care", "local-cabs", "entertainment", "pharmacy", "discount-store"],
+            "monthlyRewardCap": { "value": 1500, "currency": "INR", "cycle": "billing-cycle" }
+          },
+          "sourceUrl": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FPersonal%2FPay%2FCards%2FCredit+Card%2FCredit+Card+Landing+Page%2FCredit+Cards%2FSwiggy+HDFC+Bank+Credit+Card%2FT-and-C-Swiggy-HDFC-Bank-Credit-Card.pdf",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "other-eligible-spends",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 1, "perSpendInr": 100, "cashValueInr": 1 },
+          "conditions": {
+            "description": "Other eligible spends; excludes fuel, rent, jewellery, government spends, EMI, wallets, prepaid cards and gift cards.",
+            "exclusions": ["fuel", "rent", "jewellery", "government", "emi", "wallet", "prepaid-card", "gift-card"],
+            "monthlyRewardCap": { "value": 500, "currency": "INR", "cycle": "billing-cycle" }
+          },
+          "sourceUrl": "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FPersonal%2FPay%2FCards%2FCredit+Card%2FCredit+Card+Landing+Page%2FCredit+Cards%2FSwiggy+HDFC+Bank+Credit+Card%2FT-and-C-Swiggy-HDFC-Bank-Credit-Card.pdf",
+          "lastVerified": "2026-07-13"
+        }
+      ]
+    }
+  ]
 }

@@ -2,6 +2,50 @@
   "$schema": "../schema/reward-schema.json",
   "schemaVersion": "1.0.0",
   "issuer": { "id": "icici", "name": "ICICI Bank", "country": "IN" },
-  "cards": [],
-  "notes": "Placeholder: add official, date-verified ICICI Bank card reward rules."
+  "lastVerified": "2026-07-13",
+  "cards": [
+    {
+      "id": "amazon-pay-icici-bank-credit-card",
+      "name": "Amazon Pay ICICI Bank Credit Card",
+      "network": "Visa",
+      "rewardCurrency": "Amazon Pay balance",
+      "annualFeeInr": 0,
+      "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/amazon-pay-faq",
+      "lastVerified": "2026-07-13",
+      "rewardRules": [
+        {
+          "id": "amazon-prime",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 5, "perSpendInr": 100, "cashValueInr": 5 },
+          "conditions": { "description": "Amazon India purchases for Amazon Prime members; no earnings cap.", "merchantCategories": ["amazon" ] },
+          "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/amazon-pay-faq",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "amazon-non-prime",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 3, "perSpendInr": 100, "cashValueInr": 3 },
+          "conditions": { "description": "Amazon India purchases for non-Prime cardholders; digital products and gift cards earn 2%.", "merchantCategories": ["amazon" ] },
+          "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/amazon-pay-faq",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "amazon-pay-partners",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 2, "perSpendInr": 100, "cashValueInr": 2 },
+          "conditions": { "description": "Payments to eligible Amazon Pay partner merchant websites.", "merchantCategories": ["amazon-pay-partner" ] },
+          "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/amazon-pay-faq",
+          "lastVerified": "2026-07-13"
+        },
+        {
+          "id": "general-spends",
+          "rewardType": "cashback",
+          "rewardRate": { "value": 1, "perSpendInr": 100, "cashValueInr": 1 },
+          "conditions": { "description": "Other eligible payments; no earnings on gold, silver, precious metals, tax-related payments, Amazon EMI purchases, rent or fuel.", "exclusions": ["gold", "silver", "precious-metals", "tax", "emi", "rent", "fuel"] },
+          "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card/amazon-pay-faq",
+          "lastVerified": "2026-07-13"
+        }
+      ]
+    }
+  ]
 }
