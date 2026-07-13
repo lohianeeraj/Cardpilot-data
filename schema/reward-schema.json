@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/lohianeeraj/Cardpilot-data/schema/reward-schema.json",
+  "title": "CardPilot issuer rewards data",
+  "description": "Schema for one issuer's credit-card reward catalog.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "issuer", "cards"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "issuer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "country"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "country": { "type": "string", "pattern": "^[A-Z]{2}$" }
+      }
+    },
+    "lastVerified": { "type": "string", "format": "date" },
+    "cards": { "type": "array", "items": { "$ref": "#/$defs/card" } },
+    "notes": { "type": "string" }
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "rewardCurrency", "rewardRules"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "network": { "type": "string", "enum": ["Visa", "Mastercard", "RuPay", "American Express", "Diners Club", "Other"] },
+        "rewardCurrency": { "type": "string", "minLength": 1 },
+        "annualFeeInr": { "type": "number", "minimum": 0 },
+        "welcomeBenefits": { "type": "array", "items": { "type": "string" } },
+        "sourceUrl": { "type": "string", "format": "uri" },
+        "lastVerified": { "type": "string", "format": "date" },
+        "rewardRules": { "type": "array", "items": { "$ref": "#/$defs/rewardRule" } }
+      }
+    },
+    "rewardRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "rewardType", "rewardRate", "conditions"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "rewardType": { "type": "string", "enum": ["points", "cashback", "miles", "voucher", "other"] },
+        "rewardRate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "perSpendInr"],
+          "properties": {
+            "value": { "type": "number", "minimum": 0 },
+            "perSpendInr": { "type": "number", "exclusiveMinimum": 0 },
+            "cashValueInr": { "type": "number", "minimum": 0 }
+          }
+        },
+        "conditions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["description"],
+          "properties": {
+            "description": { "type": "string", "minLength": 1 },
+            "merchantCategories": { "type": "array", "items": { "type": "string" } },
+            "monthlyCap": { "type": "number", "minimum": 0 },
+            "minimumSpendInr": { "type": "number", "minimum": 0 },
+            "exclusions": { "type": "array", "items": { "type": "string" } },
+            "effectiveFrom": { "type": "string", "format": "date" },
+            "effectiveTo": { "type": "string", "format": "date" }
+          }
+        },
+        "sourceUrl": { "type": "string", "format": "uri" },
+        "lastVerified": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

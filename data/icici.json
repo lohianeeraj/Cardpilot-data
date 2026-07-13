@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/reward-schema.json",
+  "schemaVersion": "1.0.0",
+  "issuer": { "id": "icici", "name": "ICICI Bank", "country": "IN" },
+  "cards": [],
+  "notes": "Placeholder: add official, date-verified ICICI Bank card reward rules."
+}

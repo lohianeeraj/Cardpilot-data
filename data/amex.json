@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/reward-schema.json",
+  "schemaVersion": "1.0.0",
+  "issuer": { "id": "amex", "name": "American Express", "country": "IN" },
+  "cards": [],
+  "notes": "Placeholder: add official, date-verified American Express India card reward rules."
+}

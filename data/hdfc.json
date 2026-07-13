@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/reward-schema.json",
+  "schemaVersion": "1.0.0",
+  "issuer": { "id": "hdfc", "name": "HDFC Bank", "country": "IN" },
+  "cards": [],
+  "notes": "Placeholder: add official, date-verified HDFC Bank card reward rules."
+}

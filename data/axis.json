@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/reward-schema.json",
+  "schemaVersion": "1.0.0",
+  "issuer": { "id": "axis", "name": "Axis Bank", "country": "IN" },
+  "cards": [],
+  "notes": "Placeholder: add official, date-verified Axis Bank card reward rules."
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../schema/reward-schema.json",
+  "schemaVersion": "1.0.0",
+  "issuer": { "id": "sbi", "name": "SBI Card", "country": "IN" },
+  "cards": [],
+  "notes": "Placeholder: add official, date-verified SBI Card reward rules."
+}
